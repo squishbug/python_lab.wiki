@@ -162,6 +162,8 @@ Output:
 
 ## Operating on groups of data
 
+[https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.groupby.html](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.groupby.html)
+
 When analyzing data, you often have to operate on subsets of the dataframe at one time. In this case, pandas `groupby` is a handy tool. Say you want to find the highest `avg_temp` by `region`. You could do this using:
 ```python
 max_temps = temps.groupby("region").avg_temp.max()
